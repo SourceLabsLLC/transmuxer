@@ -162,17 +162,7 @@ module Transmuxer
           public: true,
           headers: {
             "x-amz-acl" => "public-read"
-          },
-          access_control: [
-            {
-              permission: "FULL_CONTROL",
-              grantee: "aws@zencoder.com"
-            },
-            {
-              permission: "READ",
-              grantee: "http://acs.amazonaws.com/groups/global/AllUsers"
-            }
-          ]
+          }
         },
         {
           label: "hls-360p",
@@ -187,17 +177,7 @@ module Transmuxer
           public: true,
           headers: {
             "x-amz-acl" => "public-read"
-          },
-          access_control: [
-            {
-              permission: "FULL_CONTROL",
-              grantee: "aws@zencoder.com"
-            },
-            {
-              permission: "READ",
-              grantee: "http://acs.amazonaws.com/groups/global/AllUsers"
-            }
-          ]
+          }
         },
         {
           label: "hls-480p",
@@ -212,17 +192,7 @@ module Transmuxer
           public: true,
           headers: {
             "x-amz-acl" => "public-read"
-          },
-          access_control: [
-            {
-              permission: "FULL_CONTROL",
-              grantee: "aws@zencoder.com"
-            },
-            {
-              permission: "READ",
-              grantee: "http://acs.amazonaws.com/groups/global/AllUsers"
-            }
-          ]
+          }
         },
         {
           label: "hls-720p",
@@ -237,17 +207,7 @@ module Transmuxer
           public: true,
           headers: {
             "x-amz-acl" => "public-read"
-          },
-          access_control: [
-            {
-              permission: "FULL_CONTROL",
-              grantee: "aws@zencoder.com"
-            },
-            {
-              permission: "READ",
-              grantee: "http://acs.amazonaws.com/groups/global/AllUsers"
-            }
-          ]
+          }
         },
         {
           label: "hls-1080p",
@@ -262,17 +222,7 @@ module Transmuxer
           public: true,
           headers: {
             "x-amz-acl" => "public-read"
-          },
-          access_control: [
-            {
-              permission: "FULL_CONTROL",
-              grantee: "aws@zencoder.com"
-            },
-            {
-              permission: "READ",
-              grantee: "http://acs.amazonaws.com/groups/global/AllUsers"
-            }
-          ]
+          }
         },
         {
           type: "playlist",
